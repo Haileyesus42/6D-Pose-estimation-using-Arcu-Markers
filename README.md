@@ -54,3 +54,7 @@ Estimate them once per camera with an OpenCV ChArUco calibration, then paste the
 - Pose is only as accurate as `MARKER_SIZE_MM` — measure the printed marker, including any border you may have trimmed.
 - ArUco pose is stable up to roughly 3–5 m for a 100 mm marker at 720p; beyond that, corner-detection noise dominates.
 - The 6×6 dictionary is used because it tolerates partial occlusion and motion blur better than the smaller 4×4 families.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
